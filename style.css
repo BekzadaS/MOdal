@@ -1,0 +1,65 @@
+.container{
+    background: #e45d44;
+   padding: 50px 50px ;
+   width: 30vw;
+   height: 40vw;
+   text-align: center;
+   justify-content: center;
+   margin: 50px auto;
+}
+.cont-box{
+    background: #e6e4e4;
+    padding: 20px 20px;
+    /* width: 70%; */
+    height: 60%;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    box-shadow: 10px 10px 8px rgba(0, 0, 0, 0.358);
+}
+.cont-box input{
+    text-align: center;
+    font-weight: bold;
+}
+.cont-box .login{
+    background: #32a75a;
+    color: #ffff;
+    border-bottom: 3px solid #09752e;
+}
+.p-1{
+    color: #e45d44;
+    font-weight: bold;
+}
+.p-2{
+    color: #ffff;
+}
+.btn-1{
+    background: #1977f1;
+    padding: 10px 30px ;
+   width: 200px;
+}
+.btn-2{
+    background: #41a4e8;
+    padding: 10px 30px;
+    width: 200px;
+}
+.button{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+
+}
+.button img{
+    /* width: 50%;
+    height: 70%; */
+    justify-content: left;
+    width: 30px;
+    height: 30px;
+}
+.button span{
+    /* padding: 10px; */
+    text-align: right;
+    color: white;
+    font-weight: bolder;
+  
+}
